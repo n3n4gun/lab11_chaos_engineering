@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+chaos_report.json
+resilience_report.json
+resilience_metrics.png
